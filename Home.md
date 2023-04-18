@@ -1,0 +1,2 @@
+Welcome to the PowerBIGuide wiki!
+[![Build status](https://dev.azure.com/az400lab202304usama/Partunlimted/_apis/build/status/PartsUnlimitedE2E)](https://dev.azure.com/az400lab202304usama/Partunlimted/_build/latest?definitionId=1)
